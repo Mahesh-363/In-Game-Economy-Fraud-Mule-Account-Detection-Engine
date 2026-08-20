@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "f:/Main Projects/Highly Advanced/In-Game Economy Fraud & Mule Account Detection Engine/backend/venv/Scripts/python.exe",
+  "pyrefly.pythonPath": "f:/Main Projects/Highly Advanced/In-Game Economy Fraud & Mule Account Detection Engine/backend/venv/Scripts/python.exe",
+  "pyright.pythonPath": "f:/Main Projects/Highly Advanced/In-Game Economy Fraud & Mule Account Detection Engine/backend/venv/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    "f:/Main Projects/Highly Advanced/In-Game Economy Fraud & Mule Account Detection Engine/backend"
+  ]
+}
